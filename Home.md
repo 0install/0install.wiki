@@ -1,1 +1,1 @@
-If you start here, stuff may work for you (see issues section). Do not start from GFXmonk's projects, they suffered bitrot and probably do not work any longer.
+If you start here, stuff may work for you (see issues section). Do not start from GFXmonk's 0install projects, they suffered bitrot and probably do not work any longer.
